@@ -18,7 +18,7 @@ Da biste koristili LCD_I2C biblioteku, sledite sledeće korake:
 1. Uključite biblioteku u svoj Arduino projekat dodavanjem sledeće linije na početak programa:
 
 ```cpp
-#include <LCD_I2C.h>
+#include <lcd1602i2c.h>
 ```
 
 2. Instancirajte objekat klase LCD_I2C sa odgovarajućim brojem kolona i redova na LCD-u:
@@ -61,9 +61,7 @@ Ova biblioteka sadrži sledeće metode:
 
 ```cpp
 #include <Wire.h>
-#include
-
- <LCD_I2C.h>
+#include <lcd1602i2c.h>
 
 LCD_I2C lcd(16, 2); // LCD sa 16 kolona i 2 reda
 
